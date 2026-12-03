@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adc405e58d54d83488526ca8a72aa12c, type: 3}
+  m_Name: Brochure_Default
+  m_EditorClassIdentifier: Assembly-CSharp::CruzaYAprende.BrochureConfigSO
+  _sections:
+  - _titleKey: brochure.section.pedestrian
+    _mode: 1
+    _rules:
+    - {fileID: 11400000, guid: d956ffd36a4ecdc468f5642e8e9152b6, type: 2}
+    - {fileID: 11400000, guid: cb5e4c54a48c3724599d924f776dc4b9, type: 2}
+    - {fileID: 11400000, guid: 839717bbda9bbd34ebc8fe327284807e, type: 2}
+    - {fileID: 11400000, guid: d6e369a876b4f6b418348821d497c65c, type: 2}
+    - {fileID: 11400000, guid: c0376c9ca54b92b4c95ee2bed5f885ca, type: 2}
+  - _titleKey: brochure.section.driver
+    _mode: 2
+    _rules:
+    - {fileID: 11400000, guid: d956ffd36a4ecdc468f5642e8e9152b6, type: 2}
+    - {fileID: 11400000, guid: d8577be30b2060940b2748728c239bf5, type: 2}
+    - {fileID: 11400000, guid: 839717bbda9bbd34ebc8fe327284807e, type: 2}

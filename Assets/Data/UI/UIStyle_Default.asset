@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c7d322611524d5f46af12023344847ea, type: 3}
+  m_Name: UIStyle_Default
+  m_EditorClassIdentifier: Assembly-CSharp::CruzaYAprende.UIStyleSO
+  _panel: {r: 0.07, g: 0.12, b: 0.18, a: 0.97}
+  _border: {r: 0.45, g: 0.72, b: 0.82, a: 0.5}
+  _shadow: {r: 0, g: 0, b: 0, a: 0.55}
+  _shadowOffset: {x: 0, y: -10}
+  _buttonNormal: {r: 0.05, g: 0.52, b: 0.62, a: 1}
+  _buttonHighlighted: {r: 0.09, g: 0.66, b: 0.76, a: 1}
+  _buttonPressed: {r: 0.03, g: 0.38, b: 0.46, a: 1}
+  _buttonDisabled: {r: 0.35, g: 0.4, b: 0.44, a: 0.6}
+  _focusRing: {r: 1, g: 0.86, b: 0.35, a: 1}
+  _hoverScale: 1.05
+  _pressedScale: 0.94
+  _springStiffness: 420
+  _springDamping: 22
+  _popupDuration: 0.22
+  _fadeDuration: 0.14
+  _popupStartScale: 0.82
+  _popupOvershoot: 1.7
+  _heartFull: {r: 0.95, g: 0.22, b: 0.3, a: 1}
+  _heartEmpty: {r: 0.55, g: 0.6, b: 0.66, a: 0.8}
+  _heartSize: 46
+  _heartSpacing: 8
+  _menuDriftForward: 1.5
+  _menuDriftSide: 1
+  _menuDriftPeriod: 26
+  _menuHopHeight: 0.35
+  _menuHopDuration: 0.45
+  _menuHopPause: 1.4
+  _menuCameraSize: 6.5
+  _menuCharacterSize: 2.4
+  _menuCharacterTurn: 28
+  _menuPanel: {r: 0.07, g: 0.12, b: 0.18, a: 0.82}
+  _titleColor: {r: 1, g: 0.87, b: 0.32, a: 1}
+  _titleOutline: {r: 0.05, g: 0.09, b: 0.14, a: 1}
+  _titleShadow: {r: 0, g: 0, b: 0, a: 0.7}

@@ -1,0 +1,568 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5b11a58205ec3474ca216360e9fa74a8, type: 3}
+  m_Name: UIStrings Shared Data
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.SharedTableData
+  m_TableCollectionName: UIStrings
+  m_TableCollectionNameGuidString: d82a42cb1e70b0e48b5ca7fa02e02fc9
+  m_Entries:
+  - m_Id: 4415320064
+    m_Key: game.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4448874496
+    m_Key: content.reviewWarning
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4448874497
+    m_Key: sandbox.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4448874498
+    m_Key: sandbox.instructions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4457263104
+    m_Key: sandbox.status
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4457263105
+    m_Key: sandbox.button
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404467359744
+    m_Key: hud.score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404509302784
+    m_Key: hud.mode
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404509302785
+    m_Key: result.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404509302786
+    m_Key: result.score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404509302787
+    m_Key: result.retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902749978624
+    m_Key: hud.lives
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281792
+    m_Key: game.instructions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281793
+    m_Key: pause.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281794
+    m_Key: pause.resume
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281795
+    m_Key: pause.restart
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281796
+    m_Key: menu.play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281797
+    m_Key: menu.quit
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902825476096
+    m_Key: menu.back
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113340899328
+    m_Key: infraction.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648064
+    m_Key: infraction.continue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648065
+    m_Key: rule.r01.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648066
+    m_Key: rule.r01.message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648067
+    m_Key: rule.r02.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648068
+    m_Key: rule.r02.message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648069
+    m_Key: rule.r06.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648070
+    m_Key: rule.r06.message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450313520443392
+    m_Key: result.summary.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450313704992768
+    m_Key: result.summary.entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450313704992769
+    m_Key: result.summary.none
+    m_Metadata:
+      m_Items: []
+  - m_Id: 474153172627456
+    m_Key: hud.zone
+    m_Metadata:
+      m_Items: []
+  - m_Id: 474607919067136
+    m_Key: rule.r07.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 474607981981696
+    m_Key: rule.r07.message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223606312960
+    m_Key: rule.r04.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223677616128
+    m_Key: rule.r04.message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223677616129
+    m_Key: menu.play.pedestrian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223677616130
+    m_Key: menu.play.driver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223677616131
+    m_Key: hud.mode.driver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223681810432
+    m_Key: game.instructions.driver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223681810433
+    m_Key: driver.stop.prompt
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223702781952
+    m_Key: driver.stop.done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732471539560448
+    m_Key: audio.music
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732471606669312
+    m_Key: audio.sfx
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732471606669313
+    m_Key: audio.mute.off
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732471606669314
+    m_Key: audio.mute.on
+    m_Metadata:
+      m_Items: []
+  - m_Id: 736898052812800
+    m_Key: result.newRecord
+    m_Metadata:
+      m_Items: []
+  - m_Id: 736899223023616
+    m_Key: tip.crosswalk
+    m_Metadata:
+      m_Items: []
+  - m_Id: 736900099633152
+    m_Key: tip.train
+    m_Metadata:
+      m_Items: []
+  - m_Id: 736900934299648
+    m_Key: tip.avenue
+    m_Metadata:
+      m_Items: []
+  - m_Id: 741416161275904
+    m_Key: rule.r08.name
+    m_Metadata:
+      m_Items: []
+  - m_Id: 741417381818368
+    m_Key: rule.r08.message
+    m_Metadata:
+      m_Items: []
+  - m_Id: 741418178736128
+    m_Key: hud.emergency
+    m_Metadata:
+      m_Items: []
+  - m_Id: 749531745251328
+    m_Key: hud.infractions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582613106688
+    m_Key: rule.r01.what
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049728
+    m_Key: rule.r01.why
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049729
+    m_Key: rule.r01.how
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049730
+    m_Key: rule.r01.mistake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049731
+    m_Key: rule.r02.what
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049732
+    m_Key: rule.r02.why
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049733
+    m_Key: rule.r02.how
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244032
+    m_Key: rule.r02.mistake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244033
+    m_Key: rule.r04.what
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244034
+    m_Key: rule.r04.why
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244035
+    m_Key: rule.r04.how
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244036
+    m_Key: rule.r04.mistake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244037
+    m_Key: rule.r06.what
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244038
+    m_Key: rule.r06.why
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244039
+    m_Key: rule.r06.how
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244040
+    m_Key: rule.r06.mistake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244041
+    m_Key: rule.r07.what
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244042
+    m_Key: rule.r07.why
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244043
+    m_Key: rule.r07.how
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244044
+    m_Key: rule.r07.mistake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244045
+    m_Key: rule.r08.what
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244046
+    m_Key: rule.r08.why
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244047
+    m_Key: rule.r08.how
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244048
+    m_Key: rule.r08.mistake
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754114898980864
+    m_Key: result.runTitle
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754116027248640
+    m_Key: result.stat.score
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754116752863232
+    m_Key: result.stat.record
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754117474283520
+    m_Key: result.stat.infractions
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754118174732288
+    m_Key: result.stat.crashes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754118900346880
+    m_Key: result.card.times
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754119802122240
+    m_Key: result.card.entry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754120653565952
+    m_Key: result.card.correct
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754121425317888
+    m_Key: result.review
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754122239012864
+    m_Key: result.clean
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754122993987584
+    m_Key: result.brochure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754123769933824
+    m_Key: result.event.r01.pedestrian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754124499742720
+    m_Key: result.event.r01.driver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754125233745920
+    m_Key: result.event.r02
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754126022275072
+    m_Key: result.event.r04
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754126802415616
+    m_Key: result.event.r06
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754127536418816
+    m_Key: result.event.r07
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754128287199232
+    m_Key: result.event.r08.green
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754129017008128
+    m_Key: result.event.r08.red
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756480645820416
+    m_Key: menu.brochure
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756481648259072
+    m_Key: brochure.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756482369679360
+    m_Key: brochure.section.pedestrian
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756483065933824
+    m_Key: brochure.section.driver
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756483799937024
+    m_Key: brochure.page
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756484512968704
+    m_Key: brochure.what
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756485238583296
+    m_Key: brochure.why
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756485918060544
+    m_Key: brochure.yes
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756486601732096
+    m_Key: brochure.no
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756487289597952
+    m_Key: brochure.tip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756487990046720
+    m_Key: brochure.previous
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756488736632832
+    m_Key: brochure.index
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756489470636032
+    m_Key: brochure.next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756490175279104
+    m_Key: brochure.close
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756490863144960
+    m_Key: rule.r01.tip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756491571982336
+    m_Key: rule.r02.tip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756492331151360
+    m_Key: rule.r04.tip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756493094514688
+    m_Key: rule.r06.tip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756493895626752
+    m_Key: rule.r07.tip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756494646407168
+    m_Key: rule.r08.tip
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760462600597504
+    m_Key: menu.tutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760463640784896
+    m_Key: tutorial.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760464387371008
+    m_Key: tutorial.controls
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760465276563456
+    m_Key: tutorial.start
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760466463551488
+    m_Key: tutorial.next
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760467277246464
+    m_Key: tutorial.practice
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760468065775616
+    m_Key: tutorial.task.street
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760468795584512
+    m_Key: tutorial.task.rail
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760469697359872
+    m_Key: tutorial.task.bridge
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760470515249152
+    m_Key: tutorial.task.ambulance
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760471278612480
+    m_Key: tutorial.success
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760472088113152
+    m_Key: tutorial.retry
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760472838893568
+    m_Key: tutorial.crash
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760473686142976
+    m_Key: tutorial.done.title
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760474449506304
+    m_Key: tutorial.done
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760475196092416
+    m_Key: tutorial.play
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760475951067136
+    m_Key: tutorial.toMenu
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760476756373504
+    m_Key: tutorial.offer
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760477528125440
+    m_Key: tutorial.offer.play
+    m_Metadata:
+      m_Items: []
+  m_Metadata:
+    m_Items: []
+  m_KeyGenerator:
+    rid: 1240660897714143373
+  references:
+    version: 2
+    RefIds:
+    - rid: 1240660897714143373
+      type: {class: DistributedUIDGenerator, ns: UnityEngine.Localization.Tables, asm: Unity.Localization}
+      data:
+        m_CustomEpoch: 1795557523369

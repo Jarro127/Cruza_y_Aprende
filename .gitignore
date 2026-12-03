@@ -1,0 +1,61 @@
+# Unity: keep Assets (including .meta), Packages and ProjectSettings tracked.
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.vs/
+/.idea/
+/.vscode/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Fuera del repositorio publico: documentos de trabajo y archivos que el juego no usa.
+/CLAUDE.md
+/CLAUDE.md.meta
+/Assets/Docs/
+/Assets/Docs.meta
+/Assets/Plans/
+/Assets/Plans.meta
+/Assets/Tests/
+/Assets/Tests.meta
+/Assets/TutorialInfo/
+/Assets/TutorialInfo.meta
+/Assets/Readme.asset
+/Assets/Readme.asset.meta
+/Assets/AddressableAssetsData/Windows/addressables_content_state.bin
+/Assets/AddressableAssetsData/Windows/addressables_content_state.bin.meta
+/Assets/Audio/Music/Boogie Party.mp3
+/Assets/Audio/Music/Boogie Party.mp3.meta
+# Kits Kenney: solo se usan los FBX con su textura y la licencia.
+/Assets/Art/Reemplazo/*/Models/OBJ format/
+/Assets/Art/Reemplazo/*/Models/OBJ format.meta
+/Assets/Art/Reemplazo/*/Models/GLB format/
+/Assets/Art/Reemplazo/*/Models/GLB format.meta
+/Assets/Art/Reemplazo/*/Models/Textures/
+/Assets/Art/Reemplazo/*/Models/Textures.meta
+/Assets/Art/Reemplazo/*/Previews/
+/Assets/Art/Reemplazo/*/Previews.meta
+/Assets/Art/Reemplazo/*/Preview*.png
+/Assets/Art/Reemplazo/*/Preview*.png.meta
+/Assets/Art/Reemplazo/*/Overview.html
+/Assets/Art/Reemplazo/*/Overview.html.meta
+/Assets/Art/Reemplazo/**/*.url
+/Assets/Art/Reemplazo/**/*.url.meta
+/Assets/Audio/kenney_*/*.url
+/Assets/Audio/kenney_*/*.url.meta
+/STOP.slnx

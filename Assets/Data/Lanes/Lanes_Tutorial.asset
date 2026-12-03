@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59087a2c92ce4ad44a6d295263519b87, type: 3}
+  m_Name: Lanes_Tutorial
+  m_EditorClassIdentifier: Assembly-CSharp::CruzaYAprende.LaneConfigSO
+  _seed: 42
+  _rowsAhead: 12
+  _rowsBehind: 7
+  _halfWidthCells: 5
+  _visualHalfWidth: 24
+  _safeWeight: 0.3
+  _roadWeight: 0.55
+  _trainWeight: 0.15
+  _maxBlocksWithoutTrain: 5
+  _difficulty: {fileID: 11400000, guid: 5c93831ee5edc474fbda526251cd7b35, type: 2}
+  _minSpeed: 2.2
+  _maxSpeed: 3.4
+  _vehicleLength: 1.6
+  _minGap: 2
+  _maxGap: 3
+  _vehiclesPerLane: 6
+  _initialVehiclesPerLane: 3
+  _viewportMargin: 0.1
+  _crosswalkColumnRange: 3
+  _vehiclesGoTime: 3
+  _clearBeforeWalkTime: 1.5
+  _walkTime: 4
+  _clearAfterWalkTime: 1
+  _walkBlinkTime: 1.5
+  _walkBlinkInterval: 0.25
+  _stopMargin: 0.3
+  _queueGap: 0.6
+  _bridgeMinWidth: 3
+  _bridgeHeight: 1.35
+  _railOpenTime: 6
+  _railWarningTime: 1.5
+  _railClosedTime: 1.5
+  _railClearTime: 0.8
+  _barrierMoveTime: 0.4
+  _trainSpeed: 14
+  _trainLength: 9
+  _warningBlinkTime: 0.25
+  _emergencyFirstRow: 14
+  _emergencyStreetInterval: 1
+  _emergencyCycleInterval: 1
+  _sirenBeforeWalkTime: 1
+  _emergencyArrivalTime: 3.5
+  _emergencySpeed: 7
+  _emergencyDrainTime: 4
+  _fixedLayout: 00000000000000000000000001000000000000000000000002000000000000000000000001000000010000000100000000000000000000000100000000000000
+  _fixedColumns:
+  - {x: 3, y: 2}
+  - {x: 9, y: -2}
+  - {x: 14, y: 1}

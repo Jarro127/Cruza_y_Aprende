@@ -1,0 +1,221 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51b1c81fa9a5752469ae69f0dab0a700, type: 3}
+  m_Name: SoundLibrary_Default
+  m_EditorClassIdentifier: Assembly-CSharp::CruzaYAprende.SoundLibrarySO
+  _sounds:
+  - Id: 0
+    Clips:
+    - {fileID: 8300000, guid: 1ef7c74ace3004d49a3173f416bd68f2, type: 3}
+    Volume: 0.4
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0.05
+    Delay: 0
+  - Id: 1
+    Clips:
+    - {fileID: 8300000, guid: 9a4e1fc6af1ac63408ba8178257afd0f, type: 3}
+    Volume: 0.7
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  - Id: 2
+    Clips:
+    - {fileID: 8300000, guid: 88e402beb40a24648a8ba2c12a94179e, type: 3}
+    Volume: 0.7
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  - Id: 3
+    Clips:
+    - {fileID: 8300000, guid: fae72f6be3ff7ac4e92d011ce74e5ba4, type: 3}
+    Volume: 0.6
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  - Id: 4
+    Clips:
+    - {fileID: 8300000, guid: d51d2212f06ecbc4988f838a393807e4, type: 3}
+    Volume: 0.6
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  - Id: 5
+    Clips:
+    - {fileID: 8300000, guid: 26388cf59624afb4fb478df56c1feba0, type: 3}
+    - {fileID: 8300000, guid: ae02a9bb83118224caa32e8b5648c2c7, type: 3}
+    - {fileID: 8300000, guid: a60b1375e1c5db0418eff8412c1923a2, type: 3}
+    - {fileID: 8300000, guid: c9a1f8af6d686a44086a906b8bdda154, type: 3}
+    - {fileID: 8300000, guid: 4c03bf56062fb944aa0c2632b3111fdf, type: 3}
+    Volume: 0.55
+    Pitch: 1
+    PitchVariation: 0.08
+    Cooldown: 0.05
+    Delay: 0
+  - Id: 6
+    Clips:
+    - {fileID: 8300000, guid: 76d64072d0e40d34ea57f2b9c8c06ffd, type: 3}
+    - {fileID: 8300000, guid: bc732d9a6dbdd05449b6ad4fd2f6fdf3, type: 3}
+    - {fileID: 8300000, guid: 329d951f3cc738e4e8e4e742c1666a4a, type: 3}
+    - {fileID: 8300000, guid: 6a72b08fc4b5935468bd4a016407d537, type: 3}
+    - {fileID: 8300000, guid: 025d1c6af6efc684f998ba26cca0ee23, type: 3}
+    Volume: 0.55
+    Pitch: 1
+    PitchVariation: 0.08
+    Cooldown: 0.05
+    Delay: 0
+  - Id: 7
+    Clips:
+    - {fileID: 8300000, guid: 0c37cad435611e04a9ee04b0dcfc0953, type: 3}
+    - {fileID: 8300000, guid: 96a5899b6228b6b468e598a2f19376a3, type: 3}
+    - {fileID: 8300000, guid: b161f499a5b098a48ba1324c9fa7878a, type: 3}
+    - {fileID: 8300000, guid: e3478cd31b63a054289cc9d855841f66, type: 3}
+    - {fileID: 8300000, guid: a4b55b51949c84c41b1141f802a663b8, type: 3}
+    Volume: 0.6
+    Pitch: 1
+    PitchVariation: 0.08
+    Cooldown: 0.05
+    Delay: 0
+  - Id: 8
+    Clips:
+    - {fileID: 8300000, guid: 0ed391448fa5a8743a867f88aff1cbf6, type: 3}
+    - {fileID: 8300000, guid: 37c1ec301642d824580e2756631550a3, type: 3}
+    - {fileID: 8300000, guid: 70cc9d7257c965447adf2b3051f3cdc3, type: 3}
+    - {fileID: 8300000, guid: d204b880733d21a448ab5f6039bd01ae, type: 3}
+    - {fileID: 8300000, guid: 92b12f0f3bc9d0d4ea628d1bba1a51d4, type: 3}
+    Volume: 1
+    Pitch: 1
+    PitchVariation: 0.05
+    Cooldown: 0.3
+    Delay: 0
+  - Id: 9
+    Clips:
+    - {fileID: 8300000, guid: d48919eae55c041419bc7975f58b3ef4, type: 3}
+    Volume: 0.5
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0.5
+    Delay: 0
+  - Id: 10
+    Clips:
+    - {fileID: 8300000, guid: a8f1713757b8b9d498927b680c53e3be, type: 3}
+    - {fileID: 8300000, guid: db52e8300ebec4847b837586a0dde5bf, type: 3}
+    - {fileID: 8300000, guid: 937b36279f9c1e548857b704883a3171, type: 3}
+    - {fileID: 8300000, guid: 2cda7428a00f0884caeb983173c873ab, type: 3}
+    - {fileID: 8300000, guid: 3d575654e32188c438a16d5c9c158423, type: 3}
+    Volume: 1
+    Pitch: 1
+    PitchVariation: 0.05
+    Cooldown: 0.3
+    Delay: 0
+  - Id: 11
+    Clips:
+    - {fileID: 8300000, guid: d48919eae55c041419bc7975f58b3ef4, type: 3}
+    Volume: 0.25
+    Pitch: 1
+    PitchVariation: 0.1
+    Cooldown: 6
+    Delay: 0
+  - Id: 12
+    Clips:
+    - {fileID: 8300000, guid: 5d44606ada56f4747ba1c8ba8baec00b, type: 3}
+    Volume: 0.8
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  - Id: 13
+    Clips:
+    - {fileID: 8300000, guid: c16bfc38b780ddc4eaa75ae4bf3aad44, type: 3}
+    Volume: 0.9
+    Pitch: 0.65
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0.35
+  - Id: 14
+    Clips:
+    - {fileID: 8300000, guid: 2b52f93b6de51f849ae7cddad526b250, type: 3}
+    Volume: 0.8
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  - Id: 15
+    Clips:
+    - {fileID: 8300000, guid: 59f6d158e48d8344a9ef3e63f5d15159, type: 3}
+    Volume: 0.4
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  - Id: 16
+    Clips:
+    - {fileID: 8300000, guid: d9977b92c4588d9489819d8aa59a2810, type: 3}
+    Volume: 0.3
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  - Id: 17
+    Clips:
+    - {fileID: 8300000, guid: 42c937de21dec7047b6d25467bc8fb26, type: 3}
+    Volume: 0.5
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0.55
+    Delay: 0
+  - Id: 18
+    Clips:
+    - {fileID: 8300000, guid: 1a20b02389c487d4984787323aaeacac, type: 3}
+    Volume: 0.7
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 1
+    Delay: 0
+  - Id: 19
+    Clips:
+    - {fileID: 8300000, guid: 187cb733b3f410847abe0653fbb29e90, type: 3}
+    Volume: 0.7
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  - Id: 20
+    Clips:
+    - {fileID: 8300000, guid: 464a6fec2f50092438765a84e231c914, type: 3}
+    Volume: 0.55
+    Pitch: 1
+    PitchVariation: 0
+    Cooldown: 0
+    Delay: 0
+  _playlist:
+  - {fileID: 8300000, guid: b2dee0eab4848bc4aa3f72e0b1fb8dab, type: 3}
+  - {fileID: 8300000, guid: 766198e34c4dbfb44a67e49e12d18885, type: 3}
+  _musicLevel: 0.5
+  _crossfadeTime: 3
+  _duckLevel: 0.4
+  _duckTime: 0.3
+  _fadeOutTime: 1.5
+  _defaultMusicVolume: 0.7
+  _defaultSfxVolume: 1
+  _uiVoices: 4
+  _playerVoices: 6
+  _worldVoices: 6
+  _signalRows: 6
+  _railRows: 6
+  _hornDistance: 3
+  _hornCheckInterval: 0.5
+  _hornChance: 0.35

@@ -1,0 +1,603 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e9620f8c34305754d8cc9a7e49e852d9, type: 3}
+  m_Name: UIStrings_es-MX
+  m_EditorClassIdentifier: Unity.Localization::UnityEngine.Localization.Tables.StringTable
+  m_LocaleId:
+    m_Code: es-MX
+  m_SharedData: {fileID: 11400000, guid: d82a42cb1e70b0e48b5ca7fa02e02fc9, type: 2}
+  m_Metadata:
+    m_Items: []
+  m_TableData:
+  - m_Id: 4415320064
+    m_Localized: Cruza y Aprende
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4448874496
+    m_Localized: "Contenido educativo pendiente de revisi\xF3n normativa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4448874497
+    m_Localized: "Laboratorio \xB7 recorrido jugable"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4448874498
+    m_Localized: "WASD/flechas: una casilla. Evita los coches: al chocar termina
+      la partida. Reiniciar vuelve al inicio. Esc/Espacio: diagn\xF3stico."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4457263104
+    m_Localized: "Direcci\xF3n: ({0}, {1}) \xB7 Freno: {2} \xB7 Pausa: {3} \xB7 UI:
+      {4}\nCasilla: ({5}, {6}) \xB7 Demo pool: {7}/{8}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 4457263105
+    m_Localized: Reiniciar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404467359744
+    m_Localized: 'Filas: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404509302784
+    m_Localized: "Peat\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404509302785
+    m_Localized: Fin de partida
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404509302786
+    m_Localized: 'Filas alcanzadas: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 21404509302787
+    m_Localized: Reintentar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902749978624
+    m_Localized: 'Vidas: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281792
+    m_Localized: 'WASD o flechas: moverte. Cruza por la cebra con luz verde (abajo)
+      o por el puente. Esc: pausa.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281793
+    m_Localized: Pausa
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281794
+    m_Localized: Reanudar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281795
+    m_Localized: Reiniciar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281796
+    m_Localized: Jugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902821281797
+    m_Localized: Salir
+    m_Metadata:
+      m_Items: []
+  - m_Id: 415902825476096
+    m_Localized: "Volver al men\xFA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113340899328
+    m_Localized: "Infracci\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648064
+    m_Localized: Continuar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648065
+    m_Localized: "Respeta el sem\xE1foro"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648066
+    m_Localized: "Entraste con la se\xF1al en rojo. Espera la se\xF1al verde antes
+      de cruzar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648067
+    m_Localized: Cruza por la cebra
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648068
+    m_Localized: Entraste a la calle fuera de la cebra. Busca el paso peatonal para
+      cruzar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648069
+    m_Localized: Respeta la barrera del tren
+    m_Metadata:
+      m_Items: []
+  - m_Id: 425113378648070
+    m_Localized: "Entraste a las v\xEDas con la barrera abajo. Espera a que se abra
+      por completo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450313520443392
+    m_Localized: 'Infracciones: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450313704992768
+    m_Localized: "{0} \xD7 {1}\n<size=80%>{2}</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 450313704992769
+    m_Localized: "No se registraron infracciones. Los choques no cuentan como infracci\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 474153172627456
+    m_Localized: Zona {0}
+    m_Metadata:
+      m_Items: []
+  - m_Id: 474607919067136
+    m_Localized: Usa el puente peatonal
+    m_Metadata:
+      m_Items: []
+  - m_Id: 474607981981696
+    m_Localized: Entraste a la avenida por el nivel de la calle. Cruza por el puente
+      peatonal.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223606312960
+    m_Localized: Haz alto total
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223677616128
+    m_Localized: "Entraste sin detenerte. Ante el ALTO, mant\xE9n Espacio hasta completar
+      el alto."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223677616129
+    m_Localized: "Jugar: peat\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223677616130
+    m_Localized: 'Jugar: conductor'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223677616131
+    m_Localized: Conductor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223681810432
+    m_Localized: "W o flecha arriba: avanzar. A/D o flechas a los lados: cambiar
+      de carril. En ALTO, mant\xE9n Espacio. Esc: pausa."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223681810433
+    m_Localized: "ALTO: mant\xE9n Espacio para detenerte"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 718223702781952
+    m_Localized: 'Alto completado: avanza cuando haya hueco'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732471539560448
+    m_Localized: "M\xFAsica"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732471606669312
+    m_Localized: Efectos
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732471606669313
+    m_Localized: 'Sonido: activado'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 732471606669314
+    m_Localized: 'Sonido: silenciado'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 736898052812800
+    m_Localized: "\xA1Nuevo r\xE9cord!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 736899223023616
+    m_Localized: 'Cebra: espera la luz verde (abajo) y cruza sin salirte de las franjas.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 736900099633152
+    m_Localized: "V\xEDas: si la barrera est\xE1 bajando o abajo, espera antes de
+      cruzar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 736900934299648
+    m_Localized: 'Avenida: busca la flecha y cruza por el puente peatonal.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 741416161275904
+    m_Localized: Cede el paso a emergencias
+    m_Metadata:
+      m_Items: []
+  - m_Id: 741417381818368
+    m_Localized: "Entraste a la calle con un veh\xEDculo de emergencia acerc\xE1ndose.
+      Aunque tengas luz verde, espera a que pase."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 741418178736128
+    m_Localized: "\xA1Sirena! Veh\xEDculo de emergencia: espera a que pase."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 749531745251328
+    m_Localized: 'Infracciones: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582613106688
+    m_Localized: "Cruza o avanza solo cuando tu sem\xE1foro lo permita. Con rojo,
+      espera."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049728
+    m_Localized: "El sem\xE1foro reparte los turnos para que peatones y veh\xEDculos
+      no se crucen al mismo tiempo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049729
+    m_Localized: "Espera antes de la calle, mira tu se\xF1al y comprueba que el paso
+      est\xE9 libre antes de avanzar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049730
+    m_Localized: Entrar con rojo porque parece que no viene nadie.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049731
+    m_Localized: "Cuando haya un paso peatonal, cruza por \xE9l."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049732
+    m_Localized: Es el lugar donde quienes conducen esperan ver peatones.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582655049733
+    m_Localized: Camina hasta la cebra, espera tu turno y mantente dentro de las
+      franjas hasta llegar al otro lado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244032
+    m_Localized: Cortar camino en diagonal o salirse de la cebra a media calle.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244033
+    m_Localized: "Ante una se\xF1al de ALTO, det\xE9n el veh\xEDculo por completo
+      antes de entrar al cruce."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244034
+    m_Localized: "Al detenerte tienes tiempo de ver a peatones y veh\xEDculos antes
+      de avanzar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244035
+    m_Localized: "Frena antes de la l\xEDnea, detente del todo, observa a ambos lados
+      y avanza cuando est\xE9 libre."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244036
+    m_Localized: Solo bajar la velocidad y seguir sin detenerse.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244037
+    m_Localized: "No entres a las v\xEDas cuando la barrera est\xE9 bajando o abajo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244038
+    m_Localized: Un tren no puede detenerse en poca distancia ni esquivarte.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244039
+    m_Localized: "Espera detr\xE1s de la barrera hasta que suba por completo. Si
+      hay luces o campana de aviso, es mejor esperar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244040
+    m_Localized: Intentar ganarle al tren cuando la barrera empieza a bajar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244041
+    m_Localized: En una avenida con puente peatonal, usa el puente para cruzar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244042
+    m_Localized: "El puente te separa del tr\xE1fico de una v\xEDa ancha."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244043
+    m_Localized: Busca la entrada del puente, sube y sigue de frente hasta bajar
+      al otro lado.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244044
+    m_Localized: Cruzar por abajo para ahorrar tiempo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244045
+    m_Localized: "Si se acerca un veh\xEDculo de emergencia, d\xE9jalo pasar antes
+      de cruzar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244046
+    m_Localized: Puede ir a atender a alguien, y una demora o un cruce inesperado
+      ponen vidas en riesgo.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244047
+    m_Localized: "Al o\xEDr la sirena, qu\xE9date en la banqueta, ubica el veh\xEDculo
+      y cruza cuando haya pasado y tengas paso."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 751582659244048
+    m_Localized: "Cruzar solo porque tienes verde, aunque la sirena se est\xE9 acercando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754114898980864
+    m_Localized: Fin del recorrido
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754116027248640
+    m_Localized: 'Puntaje (filas avanzadas)
+
+      <size=150%><b>{0}</b></size>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754116752863232
+    m_Localized: "R\xE9cord\n<size=150%><b>{0}</b></size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754117474283520
+    m_Localized: 'Infracciones
+
+      <size=150%><b>{0}</b></size>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754118174732288
+    m_Localized: 'Choques
+
+      <size=150%><b>{0}</b></size>'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754118900346880
+    m_Localized: 'Veces: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754119802122240
+    m_Localized: 'Fila {0}: {1}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754120653565952
+    m_Localized: Lo correcto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754121425317888
+    m_Localized: 'Norma a repasar: {0}'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754122239012864
+    m_Localized: "\xA1Felicidades! No cometiste ninguna infracci\xF3n.\n<size=70%>Los
+      choques no cuentan como infracci\xF3n.</size>"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754122993987584
+    m_Localized: Ver folleto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754123769933824
+    m_Localized: "Entraste a la calle con el sem\xE1foro peatonal en rojo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754124499742720
+    m_Localized: "Entraste al cruce con el sem\xE1foro en rojo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754125233745920
+    m_Localized: Pisaste la calle fuera de la cebra.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754126022275072
+    m_Localized: Entraste al cruce sin completar el alto.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754126802415616
+    m_Localized: "Entraste a las v\xEDas cuando la barrera estaba bajando o abajo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754127536418816
+    m_Localized: Entraste a la avenida sin usar el puente peatonal.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754128287199232
+    m_Localized: "Aunque ten\xEDas verde, entraste mientras se acercaba un veh\xEDculo
+      de emergencia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 754129017008128
+    m_Localized: "Entraste con el sem\xE1foro en rojo mientras se acercaba un veh\xEDculo
+      de emergencia."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756480645820416
+    m_Localized: Folleto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756481648259072
+    m_Localized: Folleto
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756482369679360
+    m_Localized: "Peat\xF3n"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756483065933824
+    m_Localized: Conductor
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756483799937024
+    m_Localized: "{0} \xB7 {1} de {2}"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756484512968704
+    m_Localized: "Qu\xE9 dice"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756485238583296
+    m_Localized: "Por qu\xE9 importa"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756485918060544
+    m_Localized: "S\xED: hazlo as\xED"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756486601732096
+    m_Localized: "No: error com\xFAn"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756487289597952
+    m_Localized: Consejo
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756487990046720
+    m_Localized: Anterior
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756488736632832
+    m_Localized: "\xCDndice"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756489470636032
+    m_Localized: Siguiente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756490175279104
+    m_Localized: Cerrar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756490863144960
+    m_Localized: "Aunque tu se\xF1al ya permita avanzar, mira a ambos lados antes
+      de entrar."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756491571982336
+    m_Localized: "Antes de pisar la cebra, comprueba que los veh\xEDculos se hayan
+      detenido."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756492331151360
+    m_Localized: Ya detenido, revisa a ambos lados y vuelve a mirar antes de avanzar.
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756493094514688
+    m_Localized: "Cerca de las v\xEDas, guarda el celular y atiende las luces y la
+      campana."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756493895626752
+    m_Localized: "Antes de decidir por d\xF3nde cruzar, ubica la entrada del puente."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 756494646407168
+    m_Localized: "Cerca de la calle, baja el volumen de tus aud\xEDfonos para o\xEDr
+      la sirena a tiempo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760462600597504
+    m_Localized: Tutorial
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760463640784896
+    m_Localized: "Pr\xE1ctica guiada"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760464387371008
+    m_Localized: "Mu\xE9vete con WASD o las flechas: cada toque avanza una casilla.
+      Con Esc pausas. En la pr\xE1ctica no pierdes vidas."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760465276563456
+    m_Localized: Empezar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760466463551488
+    m_Localized: Siguiente
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760467277246464
+    m_Localized: Practicar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760468065775616
+    m_Localized: "Tu turno: cruza por la cebra y entra solo con el sem\xE1foro peatonal
+      en verde."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760468795584512
+    m_Localized: 'Tu turno: cruza con la barrera arriba. Si las luces parpadean o
+      la barrera baja, mejor espera.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760469697359872
+    m_Localized: 'Tu turno: busca el puente y cruza la avenida por arriba.'
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760470515249152
+    m_Localized: "Tu turno: si oyes la sirena, espera. Cruza por la cebra cuando
+      haya pasado y el sem\xE1foro siga en verde."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760471278612480
+    m_Localized: "\xA1Bien hecho! Sigue avanzando."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760472088113152
+    m_Localized: "Int\xE9ntalo de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760472838893568
+    m_Localized: "Te alcanz\xF3 un veh\xEDculo. Int\xE9ntalo de nuevo."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760473686142976
+    m_Localized: "\xA1Pr\xE1ctica terminada!"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760474449506304
+    m_Localized: "Ya repasaste las normas del peat\xF3n."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760475196092416
+    m_Localized: Jugar
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760475951067136
+    m_Localized: "Men\xFA"
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760476756373504
+    m_Localized: "\xBFEs tu primera vez? Puedes hacer antes la pr\xE1ctica guiada."
+    m_Metadata:
+      m_Items: []
+  - m_Id: 760477528125440
+    m_Localized: Jugar ya
+    m_Metadata:
+      m_Items: []
+  references:
+    version: 2
+    RefIds: []

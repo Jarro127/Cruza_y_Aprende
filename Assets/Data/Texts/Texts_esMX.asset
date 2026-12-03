@@ -1,0 +1,928 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da1400892fe9aa7428c1af1c1fc875fd, type: 3}
+  m_Name: Texts_esMX
+  m_EditorClassIdentifier: Assembly-CSharp::CruzaYAprende.TextCatalogSO
+  _entries:
+  - _key: game.title
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: game.title
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: content.reviewWarning
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: content.reviewWarning
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: sandbox.title
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: sandbox.title
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: sandbox.instructions
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: sandbox.instructions
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: sandbox.status
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: sandbox.status
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: sandbox.button
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: sandbox.button
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: hud.score
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: hud.score
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: hud.mode
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: hud.mode
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.title
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.title
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.score
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.score
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.retry
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.retry
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: hud.lives
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: hud.lives
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: game.instructions
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: game.instructions
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: pause.title
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: pause.title
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: pause.resume
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: pause.resume
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: pause.restart
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: pause.restart
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: menu.play
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: menu.play
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: menu.quit
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: menu.quit
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: menu.back
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: menu.back
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.summary.title
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.summary.title
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.summary.entry
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.summary.entry
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.summary.none
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.summary.none
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: hud.zone
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: hud.zone
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: driver.stop.prompt
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: driver.stop.prompt
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: driver.stop.done
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: driver.stop.done
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.newRecord
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.newRecord
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tip.crosswalk
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tip.crosswalk
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tip.train
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tip.train
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tip.avenue
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tip.avenue
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: rule.r08.name
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: rule.r08.name
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: rule.r08.message
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: rule.r08.message
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: hud.emergency
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: hud.emergency
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: hud.infractions
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: hud.infractions
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.runTitle
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.runTitle
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.stat.score
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.stat.score
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.stat.record
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.stat.record
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.stat.infractions
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.stat.infractions
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.stat.crashes
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.stat.crashes
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.card.times
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.card.times
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.card.entry
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.card.entry
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.card.correct
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.card.correct
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.review
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.review
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.clean
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.clean
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.brochure
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.brochure
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.event.r01.pedestrian
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.event.r01.pedestrian
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.event.r01.driver
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.event.r01.driver
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.event.r02
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.event.r02
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.event.r04
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.event.r04
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.event.r06
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.event.r06
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.event.r07
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.event.r07
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.event.r08.green
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.event.r08.green
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: result.event.r08.red
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: result.event.r08.red
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: menu.brochure
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: menu.brochure
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.title
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.title
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.section.pedestrian
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.section.pedestrian
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.section.driver
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.section.driver
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.page
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.page
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.what
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.what
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.why
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.why
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.yes
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.yes
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.no
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.no
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.tip
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.tip
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.previous
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.previous
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.index
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.index
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.next
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.next
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: brochure.close
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: brochure.close
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: rule.r01.tip
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: rule.r01.tip
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: rule.r02.tip
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: rule.r02.tip
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: rule.r04.tip
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: rule.r04.tip
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: rule.r06.tip
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: rule.r06.tip
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: rule.r07.tip
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: rule.r07.tip
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: rule.r08.tip
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: rule.r08.tip
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: menu.tutorial
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: menu.tutorial
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.title
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.title
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.controls
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.controls
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.start
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.start
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.next
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.next
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.practice
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.practice
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.task.street
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.task.street
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.task.rail
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.task.rail
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.task.bridge
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.task.bridge
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.task.ambulance
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.task.ambulance
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.success
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.success
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.retry
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.retry
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.crash
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.crash
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.done.title
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.done.title
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.done
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.done
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.play
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.play
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.toMenu
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.toMenu
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.offer
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.offer
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  - _key: tutorial.offer.play
+    _text:
+      m_TableReference:
+        m_TableCollectionName: UIStrings
+      m_TableEntryReference:
+        m_KeyId: 0
+        m_Key: tutorial.offer.play
+      m_FallbackState: 0
+      m_WaitForCompletion: 0
+      m_LocalVariables: []
+  references:
+    version: 2
+    RefIds: []

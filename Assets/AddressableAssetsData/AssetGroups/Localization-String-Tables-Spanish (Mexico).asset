@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbb281ee3bf0b054c82ac2347e9e782c, type: 3}
+  m_Name: Localization-String-Tables-Spanish (Mexico)
+  m_EditorClassIdentifier: Unity.Addressables.Editor::UnityEditor.AddressableAssets.Settings.AddressableAssetGroup
+  m_GroupName: Localization-String-Tables-Spanish (Mexico)
+  m_GUID: 36d0d9ab1b5f51944accd40eb81ca2a4
+  m_SerializeEntries:
+  - m_GUID: c170d6f7fde1bf742ab69ded3f38a162
+    m_Address: UIStrings_es-MX
+    m_ReadOnly: 1
+    m_SerializedLabels:
+    - Locale-es-MX
+    FlaggedDuringContentUpdateRestriction: 0
+  m_ReadOnly: 1
+  m_Settings: {fileID: 11400000, guid: 3f6981f4f2f06ae489f5ced6f01cc52a, type: 2}
+  m_SchemaSet:
+    m_Schemas:
+    - {fileID: 11400000, guid: 1198c3507613c394a811441f7f300a0e, type: 2}
+    - {fileID: 11400000, guid: fe22fe8ca4e9a9e4db78c6f759f80591, type: 2}
+    - {fileID: 11400000, guid: 1957c4a3d6e3f3d498a5ae0e6d3e087a, type: 2}
